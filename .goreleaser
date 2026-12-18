@@ -126,13 +126,13 @@ brews:
     # Defaults are shown.
     commit_author:
       name: goreleaserbot
-      email: release@jmoney.dev
+      email: release@jmoney.monette.io
 
     commit_msg_template: "Brew formula update for sagemaker-endpoint-management version {{ .Tag }}"
 
     folder: Formula
 
-    homepage: "https://jmoney.dev/sagemaker-endpoint-management"
+    homepage: "https://jmoney.monette.io/sagemaker-endpoint-management"
 
     description: "Management utility for AWS Sagemaker Endpoints"
 
@@ -174,13 +174,13 @@ brews:
     # Defaults are shown.
     commit_author:
       name: goreleaserbot
-      email: release@jmoney.dev
+      email: release@jmoney.monette.io
 
     commit_msg_template: "Brew formula update for sagemaker-endpoint-management version Latest"
 
     folder: Formula
 
-    homepage: "https://jmoney.dev/sagemaker-endpoint-management"
+    homepage: "https://jmoney.monette.io/sagemaker-endpoint-management"
 
     description: "Management utility for AWS Sagemaker Endpoints"
 
